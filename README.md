@@ -116,12 +116,6 @@ Multi-step workflows that chain operations into a business task.
 - [Meta Update Current User Profile](https://apis.io/arazzos/meta/meta-update-current-user-profile-workflow/)
 - [Meta Verify And Update User](https://apis.io/arazzos/meta/meta-verify-and-update-user-workflow/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/meta/](https://apis.io/graphqls/meta/meta-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -134,13 +128,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Meta Agentic Access](https://apis.io/agentic-access/meta/meta-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Meta Marketing API Ad Campaign](https://apis.io/schemas/meta/ad-campaign/)
 - [Meta Graph API Media](https://apis.io/schemas/meta/media/)
 - [Meta Messaging API Message](https://apis.io/schemas/meta/message/)
+- [PagedList](https://apis.io/schemas/meta/meta-paged-list/)
+- [SuccessResponse](https://apis.io/schemas/meta/meta-success-response/)
+- [User](https://apis.io/schemas/meta/meta-user/)
 - [Meta Graph API Page](https://apis.io/schemas/meta/page/)
 - [Meta Graph API Post](https://apis.io/schemas/meta/post/)
 - [Meta Graph API User](https://apis.io/schemas/meta/user/)
@@ -161,17 +158,21 @@ Postman and Open Collection request collections.
 - [Meta Users API](https://apis.io/collections/meta/open-meta-users-api/)
 - [Meta Graph API - User](https://apis.io/collections/meta/postman-meta/)
 
-#### Overlays (1)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Meta Custom Audiences Api Phrasing Overlay](https://apis.io/overlays/meta/meta-custom-audiences-api-phrasing-overlay/)
 - [Meta Openapi Overlay](https://apis.io/overlays/meta/meta-openapi-overlay/)
+- [Meta Pages Api Phrasing Overlay](https://apis.io/overlays/meta/meta-pages-api-phrasing-overlay/)
+- [Meta Users Api Phrasing Overlay](https://apis.io/overlays/meta/meta-users-api-phrasing-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Meta — jsonschema rules](https://apis.io/rules/meta/meta-jsonschema-spectral-rules/)
+- [Meta API Rules](https://apis.io/rules/meta/meta-rules/)
 
 #### Security (3)
 
